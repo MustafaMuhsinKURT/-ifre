@@ -1,0 +1,19 @@
+import random
+
+gizli = random.randint(1, 20)
+
+for deneme in range(1, 6):
+    tahmin = int(input(f"Deneme {deneme}: 1 ile 20 arasındaki sayıyı tahmin edin: "))
+
+    if tahmin == gizli:
+        print("Tebrikler! Doğru tahmin ettiniz!")
+        break
+
+    elif tahmin < gizli:
+        print("Gizli sayı daha yüksektir.")
+
+    else:
+        print("Gizli sayı daha düşüktür.")
+
+else:
+    print(f"Deneme hakkı kalmadı. Gizli sayı {gizli}'ydi.")
